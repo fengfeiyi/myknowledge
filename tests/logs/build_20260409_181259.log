@@ -1,0 +1,19 @@
+发现 15 个 PDF 文件
+解析 PDF:   0%|          | 0/15 [00:00<?, ?it/s]解析 PDF:   7%|▋         | 1/15 [00:00<00:01,  8.74it/s]解析 PDF:  27%|██▋       | 4/15 [00:00<00:00, 11.50it/s]解析 PDF:  40%|████      | 6/15 [00:00<00:00, 13.89it/s]解析 PDF:  53%|█████▎    | 8/15 [00:00<00:00, 11.54it/s]解析 PDF:  67%|██████▋   | 10/15 [00:00<00:00, 13.23it/s]解析 PDF:  80%|████████  | 12/15 [00:00<00:00, 13.81it/s]解析 PDF:  93%|█████████▎| 14/15 [00:01<00:00, 13.29it/s]解析 PDF: 100%|██████████| 15/15 [00:01<00:00, 11.21it/s]
+✓ YOLOv4- Optimal Speed and Accuracy of Object Detection.pdf -> YOLOv4- Optimal Speed and Accuracy of Object Detection.json
+✓ YOLOv3- An Incremental Improvement.pdf -> YOLOv3- An Incremental Improvement.json
+✓ Feature Pyramid Networks for Object Detection.pdf -> Feature Pyramid Networks for Object Detection.json
+✓ Objects as Points.pdf -> Objects as Points.json
+✓ DEFORMABLE DETR- DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION.pdf -> DEFORMABLE DETR- DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION.json
+✓ Hillclimbing saddle point inflation.pdf -> Hillclimbing saddle point inflation.json
+✓ Mask R-CNN.pdf -> Mask R-CNN.json
+✓ End-to-End Object Detection with Transformers.pdf -> End-to-End Object Detection with Transformers.json
+✓ YOLO9000- Better, Faster, Stronger.pdf -> YOLO9000- Better, Faster, Stronger.json
+✓ MARGIN-MIXUP- A METHOD FOR ROBUST SPEAKER VERIFICATION IN MULTI-SPEAKER AUDIO.pdf -> MARGIN-MIXUP- A METHOD FOR ROBUST SPEAKER VERIFICATION IN MULTI-SPEAKER AUDIO.json
+✓ Focal Loss for Dense Object Detection.pdf -> Focal Loss for Dense Object Detection.json
+✓ You Only Look Once- Unified, Real-Time Object Detection.pdf -> You Only Look Once- Unified, Real-Time Object Detection.json
+✓ YOLOX- Exceeding YOLO Series in 2021.pdf -> YOLOX- Exceeding YOLO Series in 2021.json
+✓ SSD- Single Shot MultiBox Detector.pdf -> SSD- Single Shot MultiBox Detector.json
+✓ FCOS- Fully Convolutional One-Stage Object Detection.pdf -> FCOS- Fully Convolutional One-Stage Object Detection.json
+
+成功解析 15/15 个文件

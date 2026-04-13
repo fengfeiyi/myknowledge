@@ -1,0 +1,263 @@
+{
+  "test_time": "2026-04-10 14:36:11",
+  "total_questions": 5,
+  "vectorstore_docs": 405,
+  "embedding_model": "BAAI/bge-m3",
+  "top_k": 5,
+  "metrics": {
+    "avg_hit_rate": 0.9,
+    "avg_similarity": 0.6187,
+    "avg_latency_s": 0.182,
+    "total_latency_s": 0.908
+  },
+  "question_results": [
+    {
+      "id": "Q1",
+      "question": "YOLOv4 相比 YOLOv3 做了哪些改进？",
+      "category": "模型对比",
+      "expected_papers": [
+        "YOLOv4",
+        "YOLOv3"
+      ],
+      "hit_rate": 1.0,
+      "top1_score": 0.6633254885673523,
+      "avg_score": 0.6378342509269714,
+      "latency_s": 0.382,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.6633,
+          "paper": "YOLOv4- Optimal Speed and Accuracy of Object Detection.pdf",
+          "section": "3. Methodology",
+          "snippet": "--- Page 7 ---\n\nFigure 5: Modiﬁed SAM. Figure 6: Modiﬁed PAN. 3.4. YOLOv4\nIn this section, we shall elaborate the details of YOLOv4. YOLOv4 consists of:\n• Backbone: CSPDarknet53\n• Neck: SPP , PAN\n• He"
+        },
+        {
+          "rank": 2,
+          "score": 0.644,
+          "paper": "YOLOX- Exceeding YOLO Series in 2021.pdf",
+          "section": "1. Introduction",
+          "snippet": "With the development of object detection, YOLO se-\nries [23, 24, 25, 1, 7] always pursuit the optimal speed and\naccuracy trade-off for real-time applications. They extract\nthe most advanced detection "
+        },
+        {
+          "rank": 3,
+          "score": 0.6379,
+          "paper": "YOLOv3- An Incremental Improvement.pdf",
+          "section": "Abstract",
+          "snippet": "We present some updates to YOLO! We made a bunch\nof little design changes to make it better. We also trained\nthis new network that’s pretty swell. It’s a little bigger than\nlast time but more accurate"
+        },
+        {
+          "rank": 4,
+          "score": 0.6286,
+          "paper": "YOLOv3- An Incremental Improvement.pdf",
+          "section": "1. Introduction",
+          "snippet": "YOLOv3 is much better than SSD variants and comparable to\nstate-of-the-art models on the AP50 metric. models like RetinaNet in this metric though. However, when we look at the “old” detection metric o"
+        },
+        {
+          "rank": 5,
+          "score": 0.6153,
+          "paper": "YOLOX- Exceeding YOLO Series in 2021.pdf",
+          "section": "Abstract",
+          "snippet": "In this report, we present some experienced improve-\nments to YOLO series, forming a new high-performance\ndetector — YOLOX. We switch the YOLO detector to an\nanchor-free manner and conduct other advan"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "question": "DETR 是如何用 Transformer 做端到端目标检测的？",
+      "category": "架构理解",
+      "expected_papers": [
+        "DETR",
+        "End-to-End"
+      ],
+      "hit_rate": 1.0,
+      "top1_score": 0.6800357103347778,
+      "avg_score": 0.6658778309822082,
+      "latency_s": 0.201,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.68,
+          "paper": "End-to-End Object Detection with Transformers.pdf",
+          "section": "Abstract. We present a new method that views object detection as a",
+          "snippet": "Unlike most\nexisting detection methods, DETR doesn’t require any customized layers, and\nthus can be reproduced easily in any framework that contains standard CNN\nand transformer classes.1. Compared to"
+        },
+        {
+          "rank": 2,
+          "score": 0.6793,
+          "paper": "DEFORMABLE DETR- DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION.pdf",
+          "section": "ABSTRACT",
+          "snippet": "DETR has been recently proposed to eliminate the need for many hand-designed\ncomponents in object detection while demonstrating good performance. However,\nit suffers from slow convergence and limited "
+        },
+        {
+          "rank": 3,
+          "score": 0.6611,
+          "paper": "End-to-End Object Detection with Transformers.pdf",
+          "section": "Abstract. We present a new method that views object detection as a",
+          "snippet": "To simplify these pipelines,\nwe propose a direct set prediction approach to bypass the surrogate tasks. This\nend-to-end philosophy has led to signiﬁcant advances in complex structured pre-\ndiction tas"
+        },
+        {
+          "rank": 4,
+          "score": 0.6556,
+          "paper": "End-to-End Object Detection with Transformers.pdf",
+          "section": "Abstract. We present a new method that views object detection as a",
+          "snippet": "direct set prediction problem. Our approach streamlines the detection\npipeline, eﬀectively removing the need for many hand-designed compo-\nnents like a non-maximum suppression procedure or anchor gene"
+        },
+        {
+          "rank": 5,
+          "score": 0.6534,
+          "paper": "DEFORMABLE DETR- DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION.pdf",
+          "section": "ABSTRACT",
+          "snippet": "(2) DETR delivers relatively low performance\nat detecting small objects. Modern object detectors usually exploit multi-scale features, where small\nobjects are detected from high-resolution feature map"
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "question": "Focal Loss 的设计动机是什么，如何解决类别不平衡问题？",
+      "category": "损失函数",
+      "expected_papers": [
+        "Focal Loss",
+        "RetinaNet"
+      ],
+      "hit_rate": 0.5,
+      "top1_score": 0.6184207797050476,
+      "avg_score": 0.5955430150032044,
+      "latency_s": 0.139,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.6184,
+          "paper": "Focal Loss for Dense Object Detection.pdf",
+          "section": "2. Related Work",
+          "snippet": "Robust Estimation: There has been much interest in de-\nsigning robust loss functions (e.g., Huber loss ) that re-\nduce the contribution of outliers by down-weighting the loss\nof examples with large er"
+        },
+        {
+          "rank": 2,
+          "score": 0.6114,
+          "paper": "Focal Loss for Dense Object Detection.pdf",
+          "section": "1. Introduction",
+          "snippet": "In contrast, a one-stage detector must process a much\nlarger set of candidate object locations regularly sampled\nacross an image. In practice this often amounts to enumer-\nating ∼100k locations that d"
+        },
+        {
+          "rank": 3,
+          "score": 0.5908,
+          "paper": "Focal Loss for Dense Object Detection.pdf",
+          "section": "Header",
+          "snippet": "--- Page 1 ---\n\nFocal Loss for Dense Object Detection\nTsung-Yi Lin\nPriya Goyal\nRoss Girshick\nKaiming He\nPiotr Doll´ar\nFacebook AI Research (FAIR)\n0.2\n0.4\n0.6\n0.8\nprobability of ground truth class\n1\n3\n"
+        },
+        {
+          "rank": 4,
+          "score": 0.58,
+          "paper": "YOLOv4- Optimal Speed and Accuracy of Object Detection.pdf",
+          "section": "2. Related work",
+          "snippet": "Therefore Lin\net al. proposed focal loss to deal with the problem\nof data imbalance existing between various classes. An-\nother very important issue is that it is difﬁcult to express the\nrelationship "
+        },
+        {
+          "rank": 5,
+          "score": 0.5771,
+          "paper": "Focal Loss for Dense Object Detection.pdf",
+          "section": "2. Related Work",
+          "snippet": "For notational convenience, we deﬁne αt analogously\nto how we deﬁned pt. We write the α-balanced CE loss as:\nCE(pt) = −αt log(pt). (3)\nThis loss is a simple extension to CE that we consider as an\nexpe"
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "question": "FPN 特征金字塔网络的结构是怎样的？",
+      "category": "网络结构",
+      "expected_papers": [
+        "Feature Pyramid"
+      ],
+      "hit_rate": 1.0,
+      "top1_score": 0.5911336541175842,
+      "avg_score": 0.5718455076217651,
+      "latency_s": 0.092,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.5911,
+          "paper": "Feature Pyramid Networks for Object Detection.pdf",
+          "section": "Abstract",
+          "snippet": "Feature pyramids are a basic component in recognition\nsystems for detecting objects at different scales. But recent\ndeep learning object detectors have avoided pyramid rep-\nresentations, in part becau"
+        },
+        {
+          "rank": 2,
+          "score": 0.5842,
+          "paper": "Focal Loss for Dense Object Detection.pdf",
+          "section": "appendix we consider other instantiations of the focal loss",
+          "snippet": "4. RetinaNet Detector\nRetinaNet is a single, uniﬁed network composed of a\nbackbone network and two task-speciﬁc subnetworks. The\nbackbone is responsible for computing a convolutional fea-\nture map ove"
+        },
+        {
+          "rank": 3,
+          "score": 0.5698,
+          "paper": "Mask R-CNN.pdf",
+          "section": "2. Related Work",
+          "snippet": "This backbone with\nResNet-50, for example, is denoted by ResNet-50-C4. This\nis a common choice used in [19, 10, 21, 39]. We also explore another more effective backbone re-\ncently proposed by Lin et a"
+        },
+        {
+          "rank": 4,
+          "score": 0.5581,
+          "paper": "Feature Pyramid Networks for Object Detection.pdf",
+          "section": "2. Related Work",
+          "snippet": "In the following we adopt\nour method in RPN  for bounding box proposal gen-\neration and in Fast R-CNN  for object detection. To\ndemonstrate the simplicity and effectiveness of our method,\nwe make mini"
+        },
+        {
+          "rank": 5,
+          "score": 0.5561,
+          "paper": "Feature Pyramid Networks for Object Detection.pdf",
+          "section": "1. Introduction",
+          "snippet": "1(c)). Ideally,\nthe SSD-style pyramid would reuse the multi-scale feature\nmaps from different layers computed in the forward pass\nand thus come free of cost. But to avoid using low-level\nfeatures SSD "
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "question": "FCOS 和 anchor-based 方法有什么本质区别？",
+      "category": "检测范式",
+      "expected_papers": [
+        "FCOS"
+      ],
+      "hit_rate": 1.0,
+      "top1_score": 0.6317613124847412,
+      "avg_score": 0.6225625395774841,
+      "latency_s": 0.094,
+      "retrieved": [
+        {
+          "rank": 1,
+          "score": 0.6318,
+          "paper": "FCOS- Fully Convolutional One-Stage Object Detection.pdf",
+          "section": "4. Experiments",
+          "snippet": "Here, we conﬁrm that by experiments. Compared to RPNs with FPN , we replace anchor\nboxes with the method in FCOS. Moreover, we add GN into\nthe layers in FPN heads, which can make our training more\nsta"
+        },
+        {
+          "rank": 2,
+          "score": 0.6285,
+          "paper": "FCOS- Fully Convolutional One-Stage Object Detection.pdf",
+          "section": "4. Experiments",
+          "snippet": "The proposed center-ness can\neliminate the two hyper-parameters. However, after our ini-\ntial submission, it has shown that using both center-ness and\nthe thresholds can result in a better performance"
+        },
+        {
+          "rank": 3,
+          "score": 0.6253,
+          "paper": "FCOS- Fully Convolutional One-Stage Object Detection.pdf",
+          "section": "Abstract",
+          "snippet": "We propose a fully convolutional one-stage object detec-\ntor (FCOS) to solve object detection in a per-pixel predic-\ntion fashion, analogue to semantic segmentation. Almost\nall state-of-the-art object"
+        },
+        {
+          "rank": 4,
+          "score": 0.6143,
+          "paper": "FCOS- Fully Convolutional One-Stage Object Detection.pdf",
+          "section": "4. Experiments",
+          "snippet": "4.2. Comparison with State-of-the-art Detectors\nWe compare FCOS with other state-of-the-art object de-\ntectors on test −dev split of MS-COCO benchmark. For\nthese experiments, we randomly scale the sho"
+        },
+        {
+          "rank": 5,
+          "score": 0.613,
+          "paper": "FCOS- Fully Convolutional One-Stage Object Detection.pdf",
+          "section": "1. Introduction",
+          "snippet": "Object detection is a fundamental yet challenging task in\ncomputer vision, which requires the algorithm to predict a\nbounding box with a category label for each instance of in-\nterest in an image. All"
+        }
+      ]
+    }
+  ]
+}

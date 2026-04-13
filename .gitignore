@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data - large files not for git
+ori_data/
+data/
+
+# Vector store - can be rebuilt
+vectorstore/
+
+# Model caches
+*.bin
+*.safetensors
+*.gguf
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.local
+
+# Logs (keep test logs as they contain results)
+# tests/logs/ is kept intentionally
+
+# WorkBuddy internal
+.workbuddy/
+
+# OS
+Thumbs.db

@@ -1,0 +1,19 @@
+发现 15 个解析文件
+✓ YOLOv3- An Incremental Improvement.json: 14 chunks
+✓ You Only Look Once- Unified, Real-Time Object Detection.json: 27 chunks
+✓ YOLO9000- Better, Faster, Stronger.json: 22 chunks
+✓ Feature Pyramid Networks for Object Detection.json: 28 chunks
+✓ FCOS- Fully Convolutional One-Stage Object Detection.json: 32 chunks
+✓ Focal Loss for Dense Object Detection.json: 31 chunks
+✓ Objects as Points.json: 28 chunks
+✓ SSD- Single Shot MultiBox Detector.json: 32 chunks
+✓ End-to-End Object Detection with Transformers.json: 38 chunks
+✓ DEFORMABLE DETR- DEFORMABLE TRANSFORMERS FOR END-TO-END OBJECT DETECTION.json: 29 chunks
+✓ Hillclimbing saddle point inflation.json: 8 chunks
+✓ YOLOX- Exceeding YOLO Series in 2021.json: 18 chunks
+✓ Mask R-CNN.json: 39 chunks
+✓ MARGIN-MIXUP- A METHOD FOR ROBUST SPEAKER VERIFICATION IN MULTI-SPEAKER AUDIO.json: 14 chunks
+✓ YOLOv4- Optimal Speed and Accuracy of Object Detection.json: 45 chunks
+
+成功处理 15/15 个文件
+总共生成 405 个 chunks
